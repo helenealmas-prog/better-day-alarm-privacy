@@ -26,7 +26,7 @@
 <body>
 
 <h1>Privacy Policy for Better Day Alarm</h1>
-<p class="updated">Last updated: 26 September 2026</p>
+<p class="updated">Last updated: 13 December 2026</p>
 
 <p>
   Better Day Alarm ("the app", "we", "us") is an alarm clock app that shows and
@@ -36,17 +36,23 @@
 
 <h2>You can use the app without an account</h2>
 <p>
-  Setting alarms, seeing the daily quotation, and revealing its source all
-  work without creating an account. The app gives every install an anonymous
-  identifier automatically (via Firebase Authentication) so your data isn't
-  mixed up with anyone else's, but this does not identify you personally.
+  Everything in the app works for 14 days without an account: alarms, the
+  daily quotation, revealing its source, spoken narration, and the Notebook.
+  The app gives every install an anonymous identifier automatically (via
+  Firebase Authentication) so your data isn't mixed up with anyone else's,
+  but this does not identify you personally.
+</p>
+<p>
+  After 14 days, alarms carry on working for everyone, always. The daily
+  quotation, narration and the Notebook need a subscription, and subscribing
+  needs an account so the subscription belongs to something you can restore
+  on another device.
 </p>
 
 <h2>Information we collect if you create an account</h2>
 <p>
-  Creating an account (email/password, Google Sign-In, or Sign in with Apple)
-  unlocks spoken narration and the Notebook (saving quotations). Creating one
-  involves:
+  You can create an account with an email address and password, with Google
+  Sign-In, or with Sign in with Apple. Creating one involves:
 </p>
 <ul>
   <li>
@@ -62,25 +68,46 @@
   <li>
     <strong>Subscription status</strong> — whether you have an active
     subscription, handled by our subscription provider, RevenueCat, which
-    receives an identifier linked to your account and your purchase history
-    from the App Store or Google Play. We don't see or store your payment
+    receives the identifier for your account and your purchase history from
+    the App Store or Google Play. We don't see or store your payment
     details ourselves — Apple/Google handle payment directly.
   </li>
+  <li>
+    <strong>When your access runs out</strong> — we store one date against
+    your account: when your free trial ends, and when your subscription
+    renews or expires. This is what the app checks before playing narration
+    or opening your Notebook.
+  </li>
 </ul>
+<p>
+  The same record of when your trial ends is kept for people who have not
+  created an account, stored against the anonymous identifier described
+  above.
+</p>
 
 <h2>Narration</h2>
 <p>
-  When you have narration turned on, the day's quotation text (the same text
-  shown on screen, shared by all users that day — never anything personal to
-  you) is sent to our narration provider, ElevenLabs, to generate the spoken
-  audio you hear.
+  Narration is generated on our servers, not on your phone. Once a day, our
+  server sends that day's quotation text — the same text shown on screen,
+  shared by everyone that day, never anything personal to you — to our
+  narration provider, ElevenLabs, and stores the resulting audio. ElevenLabs
+  receives the quotation and nothing else: no identifier, and nothing that
+  says who asked for it.
+</p>
+<p>
+  When you play narration, your app asks our server for that day's recording
+  and tells it which voice you have chosen, so it returns the right one.
+  That request reaches us with the identifier for your account, and the voice
+  you chose is recorded in our server logs, which we keep for up to 30 days.
 </p>
 
 <h2>What stays on your device only</h2>
 <p>
-  Your alarms and your chosen narration voice are stored locally on your
-  device and are never sent to us or anyone else. Uninstalling the app or
-  clearing its data removes them.
+  Your alarms are stored on your device and are never sent to us or anyone
+  else. Your chosen narration voice is stored on your device too, but it is
+  sent with each narration request so that the right recording comes back,
+  and it is recorded in our server logs, which we keep for up to 30 days.
+  Uninstalling the app or clearing its data removes both from your device.
 </p>
 
 <h2>What we don't do</h2>
@@ -99,14 +126,32 @@
   <li><a href="https://elevenlabs.io/privacy-policy" target="_blank" rel="noopener">ElevenLabs</a> — narration audio generation</li>
   <li>Apple / Google — payment processing for subscriptions, and Sign in with
       Apple / Google Sign-In if you use them</li>
+  <li><a href="https://unsplash.com/privacy" target="_blank" rel="noopener">Unsplash</a>
+      — the welcome screen shown when you first open the app loads its
+      background photograph from Unsplash, which means their servers see
+      your device's IP address at that moment. Nothing else is sent, and
+      this happens only on that screen.</li>
 </ul>
 
 <h2>Data retention and deletion</h2>
 <p>
-  We keep your account data for as long as your account exists. To request
-  deletion of your account and associated data, email us at
-  <a href="mailto:info@betterdayalarm.com">info@betterdayalarm.com</a>
-  and we'll action it promptly.
+  We keep your account data for as long as your account exists. You can
+  delete your account yourself, at any time, in the app under
+  <strong>Account &rarr; Delete account</strong>. Your account, your
+  Notebook and the record of when your access runs out are removed
+  immediately.
+</p>
+<p>
+  Our <a href="./delete-account.html">account deletion page</a> explains
+  the steps, exactly what is removed, and what is not — in particular that
+  deleting your account does not cancel a subscription, which is held by
+  Google Play or the App Store. If you cannot open the app, email
+  <a href="mailto:info@betterdayalarm.com">info@betterdayalarm.com</a> and
+  we'll action it promptly.
+</p>
+<p>
+  Server logs, which record requests rather than your Notebook or personal
+  details, hold the identifier for your account for up to 30 days.
 </p>
 
 <h2>Children's privacy</h2>
